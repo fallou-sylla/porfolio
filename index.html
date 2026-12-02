@@ -1,63 +1,701 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Fallou Sylla — Technicien en robotique, électronique et systèmes embarqués"><title>Fallou Sylla | Robotics & AI</title><link rel="stylesheet" href="style.css"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"><script defer src="script.js"></script></head><body><div class="noise"></div><header><a class="brand" href="#home"><b>FS</b> FALLOU<span>.</span>SYLLA</a><button id="menu">☰</button><nav><a href="#about" data-fr="À propos" data-en="About">À propos</a><a href="#projects" data-fr="Projets" data-en="Projects">Projets</a><a href="#skills" data-fr="Compétences" data-en="Skills">Compétences</a><a href="#journey" data-fr="Parcours" data-en="Journey">Parcours</a><a href="#contact" data-fr="Contact" data-en="Contact">Contact</a></nav><div class="actions"><button id="lang">EN</button><button id="theme">☼</button></div></header><main><section id="home" class="hero"><div class="copy reveal"><p class="eyebrow">● ROBOTICS · AI · EMBEDDED SYSTEMS</p><h1><span data-fr="Concevoir des" data-en="Engineering">Concevoir des</span><br><em data-fr="machines intelligentes." data-en="intelligent machines.">machines intelligentes.</em></h1><p class="intro" data-fr="Je conçois, simule et intègre des systèmes robotiques intelligents, de la modélisation numérique aux prototypes physiques." data-en="I design, simulate and integrate intelligent robotic systems, from numerical models to physical prototypes.">Je conçois, simule et intègre des systèmes robotiques intelligents, de la modélisation numérique aux prototypes physiques.</p><div class="buttons"><a class="primary" href="#projects" data-fr="Explorer mes projets ↗" data-en="Explore my work ↗">Explorer mes projets ↗</a><a class="secondary" href="#contact" data-fr="Me contacter" data-en="Contact me">Me contacter</a></div><div class="stats"><div><b>09</b><small data-fr="Projets clés" data-en="Key projects">Projets clés</small></div><div><b>04</b><small data-fr="Domaines" data-en="Fields">Domaines</small></div><div><b>2027</b><small data-fr="Objectif Master" data-en="Master goal">Objectif Master</small></div></div></div><div class="visual reveal"><div class="orbit one"></div><div class="orbit two"></div><div class="photo"><img src="assets/profile.png" alt="Portrait de Fallou Sylla"><label>DAKAR, SENEGAL<br><span>ROBOTICS & EMBEDDED SYSTEMS TECHNICIAN</span></label></div><i class="chip c1">MATLAB / SIMULINK</i><i class="chip c2">ROS 2</i><i class="chip c3">COMPUTER VISION</i></div></section><div class="ticker">ROBOTICS　✳　ARTIFICIAL INTELLIGENCE　✳　COMPUTER VISION　✳　SMART CITIES　✳　EMBEDDED SYSTEMS　✳　ROBOTICS　✳　ARTIFICIAL INTELLIGENCE</div><section id="about" class="section profile-section">
-<style>
-#about.profile-section{position:relative;isolation:isolate;overflow:hidden;padding:clamp(34px,5vw,68px);border:1px solid rgba(90,190,190,.22);border-radius:28px;background:linear-gradient(135deg,rgba(13,31,43,.98),rgba(10,19,31,.96) 58%,rgba(15,48,54,.92));box-shadow:0 24px 80px rgba(0,0,0,.22)}
-#about.profile-section:before{content:"";position:absolute;width:380px;height:380px;right:-140px;top:-170px;border:1px solid rgba(85,220,197,.22);border-radius:50%;box-shadow:0 0 0 35px rgba(85,220,197,.035),0 0 0 75px rgba(85,220,197,.025);z-index:-1}
-#about .profile-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:24px}
-#about .profile-status{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid rgba(98,226,193,.28);border-radius:99px;color:#8ce8cd;background:rgba(68,190,157,.09);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
-#about .profile-status:before{content:"";width:7px;height:7px;border-radius:50%;background:#66e3b9;box-shadow:0 0 12px #66e3b9}
-#about .profile-heading{max-width:850px;margin:0 0 16px;font-size:clamp(2rem,4.4vw,3.7rem);line-height:1.06;letter-spacing:-.045em;color:#f4f8fb}
-#about .profile-heading em{color:#78ddc4;font-style:normal}
-#about .profile-summary{max-width:900px;color:#c1d0d8;font-size:clamp(1rem,1.4vw,1.16rem);line-height:1.85;margin:0 0 30px}
-#about .profile-layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(250px,.8fr);gap:20px;align-items:stretch}
-#about .profile-main,#about .profile-side{border:1px solid rgba(190,220,225,.12);border-radius:20px;background:rgba(255,255,255,.045);padding:24px}
-#about .profile-main h3,#about .profile-side h3{margin:0 0 14px;color:#f1f7f8;font-size:1rem}
-#about .profile-main p{color:#b6c7d0;line-height:1.8;margin:0 0 15px}
-#about .profile-main p:last-child{margin-bottom:0}
-#about .profile-capabilities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
-#about .profile-capability{padding:15px;border-radius:14px;background:rgba(5,15,23,.42);border:1px solid rgba(130,210,198,.13)}
-#about .profile-capability b{display:block;color:#83e0c8;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:7px}
-#about .profile-capability span{display:block;color:#d4e0e5;font-size:.88rem;line-height:1.55}
-#about .profile-side{display:flex;flex-direction:column;justify-content:space-between;gap:20px}
-#about .profile-side .method{display:grid;gap:13px}
-#about .profile-side .method-item{display:grid;grid-template-columns:36px 1fr;gap:11px;align-items:start}
-#about .profile-side .method-item strong{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:rgba(110,221,196,.12);color:#83e0c8;font-size:.78rem}
-#about .profile-side .method-item b{display:block;color:#edf6f5;font-size:.9rem;margin:1px 0 4px}
-#about .profile-side .method-item span{display:block;color:#9fb3bc;font-size:.82rem;line-height:1.5}
-#about .profile-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-#about .profile-tags span{padding:8px 11px;border:1px solid rgba(125,211,195,.2);border-radius:99px;color:#bce9df;background:rgba(80,175,155,.08);font-size:.76rem}
-@media(max-width:760px){#about .profile-layout{grid-template-columns:1fr}#about .profile-capabilities{grid-template-columns:1fr}#about.profile-section{padding:26px 20px}}
-</style>
-<p class="eyebrow">01 / PROFILE</p>
-<div class="profile-top"><span class="profile-status" data-fr="Technicien en robotique & systèmes embarqués" data-en="Robotics & embedded systems technician">Technicien en robotique & systèmes embarqués</span></div>
-<h2 class="profile-heading" data-fr="De l’électronique au <em>système intelligent.</em>" data-en="From electronics to <em>intelligent systems.</em>">De l’électronique au <em>système intelligent.</em></h2>
-<p class="profile-summary" data-fr="Technicien spécialisé en robotique, électronique et systèmes embarqués, je développe des solutions à l’intersection du matériel et du logiciel. Je travaille sur la conception, le câblage, la programmation, l’intégration et les tests de prototypes, en mobilisant la robotique mobile, les microcontrôleurs, les plateformes Raspberry Pi, la vision par ordinateur et l’intelligence artificielle." data-en="Robotics, electronics and embedded-systems technician working at the intersection of hardware and software. I develop solutions through design, wiring, programming, integration and prototype testing, using mobile robotics, microcontrollers, Raspberry Pi platforms, computer vision and artificial intelligence.">Technicien spécialisé en robotique, électronique et systèmes embarqués, je développe des solutions à l’intersection du matériel et du logiciel. Je travaille sur la conception, le câblage, la programmation, l’intégration et les tests de prototypes, en mobilisant la robotique mobile, les microcontrôleurs, les plateformes Raspberry Pi, la vision par ordinateur et l’intelligence artificielle.</p>
-<div class="profile-layout">
-  <div class="profile-main">
-    <h3 data-fr="Mon expertise en pratique" data-en="My expertise in practice">Mon expertise en pratique</h3>
-    <p data-fr="Mon expérience de projet couvre la modélisation et la simulation de systèmes sous MATLAB/Simulink, le pilotage de plateformes robotiques, l’intégration de capteurs et d’actionneurs, ainsi que le développement de solutions connectées. J’explore également l’utilisation de modèles de vision par ordinateur pour analyser l’environnement et assister la prise de décision." data-en="My project experience includes system modelling and simulation with MATLAB/Simulink, robotic-platform control, sensor and actuator integration, and connected-solution development. I also explore computer-vision models to analyse environments and support decision-making.">Mon expérience de projet couvre la modélisation et la simulation de systèmes sous MATLAB/Simulink, le pilotage de plateformes robotiques, l’intégration de capteurs et d’actionneurs, ainsi que le développement de solutions connectées. J’explore également l’utilisation de modèles de vision par ordinateur pour analyser l’environnement et assister la prise de décision.</p>
-    <p data-fr="En parallèle de mes réalisations techniques, j’ai participé à des projets collaboratifs, des hackathons et des activités d’initiation à la robotique auprès d’élèves et d’étudiants. Ces expériences renforcent ma capacité à travailler en équipe, expliquer des concepts techniques et faire avancer un projet de l’idée au prototype." data-en="Alongside my technical work, I have taken part in collaborative projects, hackathons and introductory robotics activities for pupils and students. These experiences strengthen my ability to work in a team, explain technical concepts and move a project from idea to prototype.">En parallèle de mes réalisations techniques, j’ai participé à des projets collaboratifs, des hackathons et des activités d’initiation à la robotique auprès d’élèves et d’étudiants. Ces expériences renforcent ma capacité à travailler en équipe, expliquer des concepts techniques et faire avancer un projet de l’idée au prototype.</p>
-    <div class="profile-capabilities">
-      <div class="profile-capability"><b data-fr="Robotique & contrôle" data-en="Robotics & control">Robotique & contrôle</b><span data-fr="Robotique mobile, moteurs, commande, PWM et intégration mécanique." data-en="Mobile robotics, motors, control, PWM and mechanical integration.">Robotique mobile, moteurs, commande, PWM et intégration mécanique.</span></div>
-      <div class="profile-capability"><b data-fr="Électronique embarquée" data-en="Embedded electronics">Électronique embarquée</b><span data-fr="Arduino, ESP32, Raspberry Pi, capteurs, actionneurs et communication." data-en="Arduino, ESP32, Raspberry Pi, sensors, actuators and communication.">Arduino, ESP32, Raspberry Pi, capteurs, actionneurs et communication.</span></div>
-      <div class="profile-capability"><b data-fr="Programmation & IA" data-en="Programming & AI">Programmation & IA</b><span data-fr="Python, C/C++, ROS 2, YOLO et OpenCV." data-en="Python, C/C++, ROS 2, YOLO and OpenCV.">Python, C/C++, ROS 2, YOLO et OpenCV.</span></div>
-      <div class="profile-capability"><b data-fr="Simulation & prototypage" data-en="Simulation & prototyping">Simulation & prototypage</b><span data-fr="MATLAB/Simulink, modélisation, essais et validation de prototypes." data-en="MATLAB/Simulink, modelling, testing and prototype validation.">MATLAB/Simulink, modélisation, essais et validation de prototypes.</span></div>
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Fallou Sylla — Technicien en robotique, électronique et systèmes embarqués">
+    <title>Fallou Sylla | Robotics & AI</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+<div class="noise"></div>
+
+<header>
+    <a class="brand" href="#home"><b>FS</b> FALLOU<span>.</span>SYLLA</a>
+
+    <button id="menu">☰</button>
+
+    <nav>
+        <a href="#about" data-fr="À propos" data-en="About">À propos</a>
+        <a href="#projects" data-fr="Projets" data-en="Projects">Projets</a>
+        <a href="#skills" data-fr="Compétences" data-en="Skills">Compétences</a>
+        <a href="#journey" data-fr="Parcours" data-en="Journey">Parcours</a>
+        <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+    </nav>
+
+    <div class="actions">
+        <button id="lang">EN</button>
+        <button id="theme">☼</button>
     </div>
-    <div class="profile-tags"><span>MATLAB / Simulink</span><span>ROS 2</span><span>Arduino & ESP32</span><span>Raspberry Pi</span><span>Python / C++</span><span>YOLO / OpenCV</span></div>
-  </div>
-  <aside class="profile-side">
-    <div>
-      <h3 data-fr="Ma méthode de travail" data-en="My working method">Ma méthode de travail</h3>
-      <div class="method">
-        <div class="method-item"><strong>01</strong><div><b data-fr="Analyser" data-en="Analyse">Analyser</b><span data-fr="Comprendre le besoin, les contraintes et le fonctionnement attendu." data-en="Understand the need, constraints and expected behaviour.">Comprendre le besoin, les contraintes et le fonctionnement attendu.</span></div></div>
-        <div class="method-item"><strong>02</strong><div><b data-fr="Concevoir" data-en="Design">Concevoir</b><span data-fr="Choisir l’architecture, les composants et la logique de commande." data-en="Choose the architecture, components and control logic.">Choisir l’architecture, les composants et la logique de commande.</span></div></div>
-        <div class="method-item"><strong>03</strong><div><b data-fr="Intégrer" data-en="Integrate">Intégrer</b><span data-fr="Assembler le matériel et développer le logiciel embarqué." data-en="Assemble hardware and develop embedded software.">Assembler le matériel et développer le logiciel embarqué.</span></div></div>
-        <div class="method-item"><strong>04</strong><div><b data-fr="Tester & améliorer" data-en="Test & improve">Tester & améliorer</b><span data-fr="Vérifier les performances, corriger et documenter les limites." data-en="Verify performance, troubleshoot and document limitations.">Vérifier les performances, corriger et documenter les limites.</span></div></div>
-      </div>
+</header>
+
+<main>
+
+<!-- ACCUEIL -->
+<section id="home" class="hero">
+    <div class="copy reveal">
+        <p class="eyebrow">● ROBOTICS · AI · EMBEDDED SYSTEMS</p>
+
+        <h1>
+            <span data-fr="Concevoir des" data-en="Engineering">Concevoir des</span><br>
+            <em data-fr="machines intelligentes." data-en="intelligent machines.">machines intelligentes.</em>
+        </h1>
+
+        <p class="intro"
+           data-fr="Je conçois, simule et intègre des systèmes robotiques intelligents, de la modélisation numérique aux prototypes physiques."
+           data-en="I design, simulate and integrate intelligent robotic systems, from numerical models to physical prototypes.">
+            Je conçois, simule et intègre des systèmes robotiques intelligents, de la modélisation numérique aux prototypes physiques.
+        </p>
+
+        <div class="buttons">
+            <a class="primary" href="#projects" data-fr="Explorer mes projets ↗" data-en="Explore my work ↗">Explorer mes projets ↗</a>
+            <a class="secondary" href="#contact" data-fr="Me contacter" data-en="Contact me">Me contacter</a>
+        </div>
+
+        <div class="stats">
+            <div><b>09</b><small data-fr="Projets clés" data-en="Key projects">Projets clés</small></div>
+            <div><b>04</b><small data-fr="Domaines" data-en="Fields">Domaines</small></div>
+        </div>
     </div>
-    <div>
-      <h3 data-fr="Au-delà de la technique" data-en="Beyond technical skills">Au-delà de la technique</h3>
-      <p style="color:#aebfc7;line-height:1.7;margin:0;font-size:.88rem" data-fr="Transmission des connaissances, vulgarisation technique, communication et collaboration multidisciplinaire." data-en="Knowledge sharing, technical communication, presentation and multidisciplinary collaboration.">Transmission des connaissances, vulgarisation technique, communication et collaboration multidisciplinaire.</p>
+
+    <div class="visual reveal">
+        <div class="orbit one"></div>
+        <div class="orbit two"></div>
+
+        <div class="photo">
+            <img src="assets/profile.png" alt="Portrait de Fallou Sylla">
+            <label>
+                DAKAR, SENEGAL<br>
+                <span>ROBOTICS & EMBEDDED SYSTEMS TECHNICIAN</span>
+            </label>
+        </div>
+
+        <i class="chip c1">MATLAB / SIMULINK</i>
+        <i class="chip c2">ROS 2</i>
+        <i class="chip c3">COMPUTER VISION</i>
     </div>
-  </aside>
+</section>
+
+<div class="ticker">
+    ROBOTICS　✳　ARTIFICIAL INTELLIGENCE　✳　COMPUTER VISION　✳　SMART CITIES　✳　EMBEDDED SYSTEMS　✳　ROBOTICS　✳　ARTIFICIAL INTELLIGENCE
 </div>
-</section><section id="projects" class="section"><p class="eyebrow">02 / SELECTED WORK</p><h2>Du concept au<br><em>prototype.</em></h2><div class="filters"><button class="active" data-filter="all">Tous</button><button data-filter="robotics">Robotique</button><button data-filter="ai">IA / Vision</button><button data-filter="iot">IoT</button><button data-filter="simulation">Simulation</button></div><div class="projects"><article data-cat="simulation robotics"><div class="art drone">◈<small>SIM / 001</small></div><div><small>MATLAB · SIMULINK</small><h3>Drone en vol stationnaire</h3><p>Modélisation et simulation avec analyse des perturbations du vent et de la réponse du système.</p><span>MATLAB　Simulink　Control</span></div></article><article data-cat="robotics iot"><div class="art mecanum">◉　◉<small>ROB / 002</small></div><div><small>MOBILE ROBOTICS</small><h3>Robot Mecanum</h3><p>Plateforme omnidirectionnelle à quatre moteurs DC, Arduino / ESP32, L298N et réglage PWM.</p><span>Arduino　ESP32　L298N</span></div></article><article data-cat="robotics"><div class="art golf">●　╱<small>ROB / 003</small></div><div><small>RASPBERRY PI</small><h3>Robot Golfeur</h3><p>Robot de jeu avec Raspberry Pi 3 B+, plateforme Mecanum, servo moteur et mécanisme de frappe.</p><span>Raspberry Pi　Servo　Mécanique</span></div></article><article data-cat="robotics simulation"><div class="art ros">ROS 2<small>ROS / 004</small></div><div><small>ROBOT SOFTWARE</small><h3>ROS 2 sous Ubuntu</h3><p>Préparation d’un environnement ROS 2 pour développer et simuler des systèmes robotiques.</p><span>ROS 2　Ubuntu　Python / C++</span></div></article><article data-cat="ai iot"><div class="art agri">⌁　⌁<small>AI / 005</small></div><div><small>COMPUTER VISION</small><h3>Precision Agriculture AI</h3><p>Détection YOLO des plantes saines et carencées, OpenCV et données GPS pour cartographie.</p><span>YOLO　OpenCV　GPS / CSV</span></div></article><article data-cat="iot"><div class="art clean">▣　)))<small>IOT / 006</small></div><div><small>SMART CITY</small><h3>CleanTrack</h3><p>Gestion intelligente des déchets avec capteurs de niveau, alertes et dashboard web.</p><span>ESP32　Firebase　Dashboard</span></div></article><article data-cat="iot ai"><div class="art city">▥▥▥<small>IOT / 007</small></div><div><small>ENVIRONMENTAL IOT</small><h3>SunuCity</h3><p>Concept de ville intelligente orienté surveillance environnementale et cadre de vie.</p><span>IoT　Sensors　Smart City</span></div></article><article data-cat="iot"><div class="art water">◆　≈<small>AGRI / 008</small></div><div><small>AUTOMATION</small><h3>AI Karangue · Irrigation</h3><p>Solution d’irrigation goutte-à-goutte intelligente pour optimiser l’usage de l’eau.</p><span>Arduino　Sensors　Automation</span></div></article><article data-cat="robotics ai"><div class="art arm">╱╲<small>ROB / 009</small></div><div><small>AUTOMATION</small><h3>Bras robotisé intelligent</h3><p>Bras robotisé orienté détection et déplacement d’objets dans une boucle automatisée.</p><span>Robotics　Vision　Actuators</span></div></article></div></section><section id="skills" class="section"><p class="eyebrow">03 / ENGINEERING STACK</p><h2>Une stack pour<br><em>les systèmes réels.</em></h2><div class="skillgrid"><article><b>01</b><h3>Robotique & Contrôle</h3><p>Robotique mobile, moteurs DC, PWM, mécanique, modélisation et commande.</p></article><article><b>02</b><h3>IA & Computer Vision</h3><p>Python, YOLO, OpenCV, détection d’objets, classification et analyse de données.</p></article><article><b>03</b><h3>Embedded & IoT</h3><p>Arduino, ESP32, Raspberry Pi, capteurs, actionneurs, Wi-Fi et Firebase.</p></article><article><b>04</b><h3>Simulation & Design</h3><p>MATLAB, Simulink, SolidWorks, CATIA, CAO/DAO et modélisation.</p></article><article><b>05</b><h3>Software Engineering</h3><p>C, C++, Python, ROS 2, Ubuntu, HTML, CSS et JavaScript.</p></article><article><b>06</b><h3>Prototypage</h3><p>Schémas de câblage, intégration électronique, essais et analyse des limites.</p></article></div></section><section id="journey" class="section"><p class="eyebrow">04 / JOURNEY</p><h2>Construire une expertise,<br><em>projet après projet.</em></h2><div class="timeline"><div><b>2019 — 2022</b><h3>Baccalauréat scientifique</h3><p>Lycée Seydina Lymamou Laye Guédiawaye.</p></div><div><b>2022 — Présent</b><h3>Licence Robotique</h3><p>Université Numérique Cheikh Hamidou Kane.</p></div><div><b>2024</b><h3>Gov’athon — AI Karangue</h3><p>Innovation agricole et irrigation intelligente.</p></div><div><b>2025</b><h3>Hackathons UNCHK</h3><p>Smart Cities, IoT, développement durable et projets collaboratifs.</p></div><div><b>2026</b><h3>Simulation & robotique avancée</h3><p>Drone MATLAB/Simulink, robot Mecanum, Raspberry Pi et ROS 2.</p></div></div></section><section class="section research"><div><p class="eyebrow">05 / RESEARCH INTERESTS</p><h2>Perceive.<br>Reason.<br><em>Act autonomously.</em></h2><p class="muted">Mon ambition est de développer des robots capables de percevoir leur environnement, d’analyser des données et d’agir de manière autonome dans des contextes réels.</p></div><div class="tags"><span>Autonomous Robotics</span><span>Computer Vision</span><span>AI for Agriculture</span><span>Embedded Systems</span><span>Smart Cities</span><span>Robotic Control</span></div></section><section id="contact" class="section contact"><div><p class="eyebrow">06 / LET’S CONNECT</p><h2>Construisons quelque chose<br><em>d’intelligent.</em></h2><p class="muted">Ouvert aux stages, projets, collaborations et programmes de Master en robotique et IA.</p></div><div class="details"><a href="mailto:syllafallou687@gmail.com"><small>Email</small><b>syllafallou687@gmail.com ↗</b></a><a href="tel:+221761817216"><small>Téléphone</small><b>+221 76 181 72 16 ↗</b></a><div><small>Localisation</small><b>Dakar, Sénégal</b></div><a href="https://www.linkedin.com/in/fallousylla/" target="_blank"><small>LinkedIn</small><b>fallousylla ↗</b></a><button id="copy">Copier l’email</button><p id="status"></p></div></section></main><footer>© 2026 Fallou Sylla <span>Designed & engineered with curiosity.</span><a href="#home">Back to top ↑</a></footer></body></html>
+
+<!-- PROFIL -->
+<section id="about" class="section profile-section">
+
+<style>
+#about.profile-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: clamp(34px,5vw,68px);
+    border: 1px solid rgba(90,190,190,.22);
+    border-radius: 28px;
+    background: linear-gradient(135deg,rgba(13,31,43,.98),rgba(10,19,31,.96) 58%,rgba(15,48,54,.92));
+    box-shadow: 0 24px 80px rgba(0,0,0,.22);
+}
+
+#about.profile-section:before {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    right: -140px;
+    top: -170px;
+    border: 1px solid rgba(85,220,197,.22);
+    border-radius: 50%;
+    box-shadow: 0 0 0 35px rgba(85,220,197,.035),0 0 0 75px rgba(85,220,197,.025);
+    z-index: -1;
+}
+
+#about .profile-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+#about .profile-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px 13px;
+    border: 1px solid rgba(98,226,193,.28);
+    border-radius: 99px;
+    color: #8ce8cd;
+    background: rgba(68,190,157,.09);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+#about .profile-status:before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #66e3b9;
+    box-shadow: 0 0 12px #66e3b9;
+}
+
+#about .profile-heading {
+    max-width: 850px;
+    margin: 0 0 16px;
+    font-size: clamp(2rem,4.4vw,3.7rem);
+    line-height: 1.06;
+    letter-spacing: -.045em;
+    color: #f4f8fb;
+}
+
+#about .profile-heading em {
+    color: #78ddc4;
+    font-style: normal;
+}
+
+#about .profile-summary {
+    max-width: 900px;
+    color: #c1d0d8;
+    font-size: clamp(1rem,1.4vw,1.16rem);
+    line-height: 1.85;
+    margin: 0 0 30px;
+}
+
+#about .profile-layout {
+    display: grid;
+    grid-template-columns: minmax(0,1.45fr) minmax(250px,.8fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+#about .profile-main,
+#about .profile-side {
+    border: 1px solid rgba(190,220,225,.12);
+    border-radius: 20px;
+    background: rgba(255,255,255,.045);
+    padding: 24px;
+}
+
+#about .profile-main h3,
+#about .profile-side h3 {
+    margin: 0 0 14px;
+    color: #f1f7f8;
+    font-size: 1rem;
+}
+
+#about .profile-main p {
+    color: #b6c7d0;
+    line-height: 1.8;
+    margin: 0 0 15px;
+}
+
+#about .profile-main p:last-child {
+    margin-bottom: 0;
+}
+
+#about .profile-capabilities {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+
+#about .profile-capability {
+    padding: 15px;
+    border-radius: 14px;
+    background: rgba(5,15,23,.42);
+    border: 1px solid rgba(130,210,198,.13);
+}
+
+#about .profile-capability b {
+    display: block;
+    color: #83e0c8;
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    margin-bottom: 7px;
+}
+
+#about .profile-capability span {
+    display: block;
+    color: #d4e0e5;
+    font-size: .88rem;
+    line-height: 1.55;
+}
+
+#about .profile-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+#about .profile-side .method {
+    display: grid;
+    gap: 13px;
+}
+
+#about .profile-side .method-item {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 11px;
+    align-items: start;
+}
+
+#about .profile-side .method-item strong {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: rgba(110,221,196,.12);
+    color: #83e0c8;
+    font-size: .78rem;
+}
+
+#about .profile-side .method-item b {
+    display: block;
+    color: #edf6f5;
+    font-size: .9rem;
+    margin: 1px 0 4px;
+}
+
+#about .profile-side .method-item span {
+    display: block;
+    color: #9fb3bc;
+    font-size: .82rem;
+    line-height: 1.5;
+}
+
+#about .profile-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+#about .profile-tags span {
+    padding: 8px 11px;
+    border: 1px solid rgba(125,211,195,.2);
+    border-radius: 99px;
+    color: #bce9df;
+    background: rgba(80,175,155,.08);
+    font-size: .76rem;
+}
+
+@media(max-width:760px) {
+    #about .profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    #about .profile-capabilities {
+        grid-template-columns: 1fr;
+    }
+
+    #about.profile-section {
+        padding: 26px 20px;
+    }
+}
+</style>
+
+    <p class="eyebrow">01 / PROFILE</p>
+
+    <div class="profile-top">
+        <span class="profile-status"
+              data-fr="Technicien en robotique & systèmes embarqués"
+              data-en="Robotics & embedded systems technician">
+            Technicien en robotique & systèmes embarqués
+        </span>
+    </div>
+
+    <h2 class="profile-heading"
+        data-fr="De l’électronique au <em>système intelligent.</em>"
+        data-en="From electronics to <em>intelligent systems.</em>">
+        De l’électronique au <em>système intelligent.</em>
+    </h2>
+
+    <p class="profile-summary"
+       data-fr="Technicien spécialisé en robotique, électronique et systèmes embarqués, je développe des solutions à l’intersection du matériel et du logiciel. Je travaille sur la conception, le câblage, la programmation, l’intégration et les tests de prototypes, en mobilisant la robotique mobile, les microcontrôleurs, les plateformes Raspberry Pi, la vision par ordinateur et l’intelligence artificielle."
+       data-en="Robotics, electronics and embedded-systems technician working at the intersection of hardware and software. I develop solutions through design, wiring, programming, integration and prototype testing, using mobile robotics, microcontrollers, Raspberry Pi platforms, computer vision and artificial intelligence.">
+        Technicien spécialisé en robotique, électronique et systèmes embarqués, je développe des solutions à l’intersection du matériel et du logiciel. Je travaille sur la conception, le câblage, la programmation, l’intégration et les tests de prototypes, en mobilisant la robotique mobile, les microcontrôleurs, les plateformes Raspberry Pi, la vision par ordinateur et l’intelligence artificielle.
+    </p>
+
+    <div class="profile-layout">
+
+        <div class="profile-main">
+            <h3 data-fr="Mon expertise en pratique" data-en="My expertise in practice">Mon expertise en pratique</h3>
+
+            <p data-fr="Mon expérience de projet couvre la modélisation et la simulation de systèmes sous MATLAB/Simulink, le pilotage de plateformes robotiques, l’intégration de capteurs et d’actionneurs, ainsi que le développement de solutions connectées. J’explore également l’utilisation de modèles de vision par ordinateur pour analyser l’environnement et assister la prise de décision."
+               data-en="My project experience includes system modelling and simulation with MATLAB/Simulink, robotic-platform control, sensor and actuator integration, and connected-solution development. I also explore computer-vision models to analyse environments and support decision-making.">
+                Mon expérience de projet couvre la modélisation et la simulation de systèmes sous MATLAB/Simulink, le pilotage de plateformes robotiques, l’intégration de capteurs et d’actionneurs, ainsi que le développement de solutions connectées. J’explore également l’utilisation de modèles de vision par ordinateur pour analyser l’environnement et assister la prise de décision.
+            </p>
+
+            <p data-fr="En parallèle de mes réalisations techniques, j’ai participé à des projets collaboratifs, des hackathons et des activités d’initiation à la robotique auprès d’élèves et d’étudiants. Ces expériences renforcent ma capacité à travailler en équipe, expliquer des concepts techniques et faire avancer un projet de l’idée au prototype."
+               data-en="Alongside my technical work, I have taken part in collaborative projects, hackathons and introductory robotics activities for pupils and students. These experiences strengthen my ability to work in a team, explain technical concepts and move a project from idea to prototype.">
+                En parallèle de mes réalisations techniques, j’ai participé à des projets collaboratifs, des hackathons et des activités d’initiation à la robotique auprès d’élèves et d’étudiants. Ces expériences renforcent ma capacité à travailler en équipe, expliquer des concepts techniques et faire avancer un projet de l’idée au prototype.
+            </p>
+
+            <div class="profile-capabilities">
+                <div class="profile-capability">
+                    <b data-fr="Robotique & contrôle" data-en="Robotics & control">Robotique & contrôle</b>
+                    <span data-fr="Robotique mobile, moteurs, commande, PWM et intégration mécanique."
+                          data-en="Mobile robotics, motors, control, PWM and mechanical integration.">
+                        Robotique mobile, moteurs, commande, PWM et intégration mécanique.
+                    </span>
+                </div>
+
+                <div class="profile-capability">
+                    <b data-fr="Électronique embarquée" data-en="Embedded electronics">Électronique embarquée</b>
+                    <span data-fr="Arduino, ESP32, Raspberry Pi, capteurs, actionneurs et communication."
+                          data-en="Arduino, ESP32, Raspberry Pi, sensors, actuators and communication.">
+                        Arduino, ESP32, Raspberry Pi, capteurs, actionneurs et communication.
+                    </span>
+                </div>
+
+                <div class="profile-capability">
+                    <b data-fr="Programmation & IA" data-en="Programming & AI">Programmation & IA</b>
+                    <span data-fr="Python, C/C++, ROS 2, YOLO et OpenCV."
+                          data-en="Python, C/C++, ROS 2, YOLO and OpenCV.">
+                        Python, C/C++, ROS 2, YOLO et OpenCV.
+                    </span>
+                </div>
+
+                <div class="profile-capability">
+                    <b data-fr="Simulation & prototypage" data-en="Simulation & prototyping">Simulation & prototypage</b>
+                    <span data-fr="MATLAB/Simulink, modélisation, essais et validation de prototypes."
+                          data-en="MATLAB/Simulink, modelling, testing and prototype validation.">
+                        MATLAB/Simulink, modélisation, essais et validation de prototypes.
+                    </span>
+                </div>
+            </div>
+
+            <div class="profile-tags">
+                <span>MATLAB / Simulink</span>
+                <span>ROS 2</span>
+                <span>Arduino & ESP32</span>
+                <span>Raspberry Pi</span>
+                <span>Python / C++</span>
+                <span>YOLO / OpenCV</span>
+            </div>
+        </div>
+
+        <aside class="profile-side">
+            <div>
+                <h3 data-fr="Ma méthode de travail" data-en="My working method">Ma méthode de travail</h3>
+
+                <div class="method">
+                    <div class="method-item">
+                        <strong>01</strong>
+                        <div>
+                            <b data-fr="Analyser" data-en="Analyse">Analyser</b>
+                            <span data-fr="Comprendre le besoin, les contraintes et le fonctionnement attendu."
+                                  data-en="Understand the need, constraints and expected behaviour.">
+                                Comprendre le besoin, les contraintes et le fonctionnement attendu.
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="method-item">
+                        <strong>02</strong>
+                        <div>
+                            <b data-fr="Concevoir" data-en="Design">Concevoir</b>
+                            <span data-fr="Choisir l’architecture, les composants et la logique de commande."
+                                  data-en="Choose the architecture, components and control logic.">
+                                Choisir l’architecture, les composants et la logique de commande.
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="method-item">
+                        <strong>03</strong>
+                        <div>
+                            <b data-fr="Intégrer" data-en="Integrate">Intégrer</b>
+                            <span data-fr="Assembler le matériel et développer le logiciel embarqué."
+                                  data-en="Assemble hardware and develop embedded software.">
+                                Assembler le matériel et développer le logiciel embarqué.
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="method-item">
+                        <strong>04</strong>
+                        <div>
+                            <b data-fr="Tester & améliorer" data-en="Test & improve">Tester & améliorer</b>
+                            <span data-fr="Vérifier les performances, corriger et documenter les limites."
+                                  data-en="Verify performance, troubleshoot and document limitations.">
+                                Vérifier les performances, corriger et documenter les limites.
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 data-fr="Au-delà de la technique" data-en="Beyond technical skills">Au-delà de la technique</h3>
+                <p style="color:#aebfc7;line-height:1.7;margin:0;font-size:.88rem"
+                   data-fr="Transmission des connaissances, vulgarisation technique, communication et collaboration multidisciplinaire."
+                   data-en="Knowledge sharing, technical communication, presentation and multidisciplinary collaboration.">
+                    Transmission des connaissances, vulgarisation technique, communication et collaboration multidisciplinaire.
+                </p>
+            </div>
+        </aside>
+    </div>
+</section>
+
+<!-- PROJETS -->
+<section id="projects" class="section">
+    <p class="eyebrow">02 / SELECTED WORK</p>
+    <h2>Du concept au<br><em>prototype.</em></h2>
+
+    <div class="filters">
+        <button class="active" data-filter="all">Tous</button>
+        <button data-filter="robotics">Robotique</button>
+        <button data-filter="ai">IA / Vision</button>
+        <button data-filter="iot">IoT</button>
+        <button data-filter="simulation">Simulation</button>
+    </div>
+
+    <div class="projects">
+
+        <article data-cat="simulation robotics">
+            <div class="art drone">◈<small>SIM / 001</small></div>
+            <div>
+                <small>MATLAB · SIMULINK</small>
+                <h3>Drone en vol stationnaire</h3>
+                <p>Modélisation et simulation avec analyse des perturbations du vent et de la réponse du système.</p>
+                <span>MATLAB　Simulink　Control</span>
+            </div>
+        </article>
+
+        <article data-cat="robotics iot">
+            <div class="art mecanum">◉　◉<small>ROB / 002</small></div>
+            <div>
+                <small>MOBILE ROBOTICS</small>
+                <h3>Robot Mecanum</h3>
+                <p>Plateforme omnidirectionnelle à quatre moteurs DC, Arduino / ESP32, L298N et réglage PWM.</p>
+                <span>Arduino　ESP32　L298N</span>
+            </div>
+        </article>
+
+        <article data-cat="robotics">
+            <div class="art golf">●　╱<small>ROB / 003</small></div>
+            <div>
+                <small>RASPBERRY PI</small>
+                <h3>Robot Golfeur</h3>
+                <p>Robot de jeu avec Raspberry Pi 3 B+, plateforme Mecanum, servo moteur et mécanisme de frappe.</p>
+                <span>Raspberry Pi　Servo　Mécanique</span>
+            </div>
+        </article>
+
+        <article data-cat="robotics simulation">
+            <div class="art ros">ROS 2<small>ROS / 004</small></div>
+            <div>
+                <small>ROBOT SOFTWARE</small>
+                <h3>ROS 2 sous Ubuntu</h3>
+                <p>Préparation d’un environnement ROS 2 pour développer et simuler des systèmes robotiques.</p>
+                <span>ROS 2　Ubuntu　Python / C++</span>
+            </div>
+        </article>
+
+        <article data-cat="ai iot">
+            <div class="art agri">⌁　⌁<small>AI / 005</small></div>
+            <div>
+                <small>COMPUTER VISION</small>
+                <h3>Precision Agriculture AI</h3>
+                <p>Détection YOLO des plantes saines et carencées, OpenCV et données GPS pour cartographie.</p>
+                <span>YOLO　OpenCV　GPS / CSV</span>
+            </div>
+        </article>
+
+        <article data-cat="iot">
+            <div class="art clean">▣　)))<small>IOT / 006</small></div>
+            <div>
+                <small>SMART CITY</small>
+                <h3>CleanTrack</h3>
+                <p>Gestion intelligente des déchets avec capteurs de niveau, alertes et dashboard web.</p>
+                <span>ESP32　Firebase　Dashboard</span>
+            </div>
+        </article>
+
+        <article data-cat="iot ai">
+            <div class="art city">▥▥▥<small>IOT / 007</small></div>
+            <div>
+                <small>ENVIRONMENTAL IOT</small>
+                <h3>SunuCity</h3>
+                <p>Concept de ville intelligente orienté surveillance environnementale et cadre de vie.</p>
+                <span>IoT　Sensors　Smart City</span>
+            </div>
+        </article>
+
+        <article data-cat="iot">
+            <div class="art water">◆　≈<small>AGRI / 008</small></div>
+            <div>
+                <small>AUTOMATION</small>
+                <h3>AI Karangue · Irrigation</h3>
+                <p>Solution d’irrigation goutte-à-goutte intelligente pour optimiser l’usage de l’eau.</p>
+                <span>Arduino　Sensors　Automation</span>
+            </div>
+        </article>
+
+        <article data-cat="robotics ai">
+            <div class="art arm">╱╲<small>ROB / 009</small></div>
+            <div>
+                <small>AUTOMATION</small>
+                <h3>Bras robotisé intelligent</h3>
+                <p>Bras robotisé orienté détection et déplacement d’objets dans une boucle automatisée.</p>
+                <span>Robotics　Vision　Actuators</span>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- COMPÉTENCES -->
+<section id="skills" class="section">
+    <p class="eyebrow">03 / ENGINEERING STACK</p>
+    <h2>Une stack pour<br><em>les systèmes réels.</em></h2>
+
+    <div class="skillgrid">
+        <article>
+            <b>01</b>
+            <h3>Robotique & Contrôle</h3>
+            <p>Robotique mobile, moteurs DC, PWM, mécanique, modélisation et commande.</p>
+        </article>
+
+        <article>
+            <b>02</b>
+            <h3>IA & Computer Vision</h3>
+            <p>Python, YOLO, OpenCV, détection d’objets, classification et analyse de données.</p>
+        </article>
+
+        <article>
+            <b>03</b>
+            <h3>Embedded & IoT</h3>
+            <p>Arduino, ESP32, Raspberry Pi, capteurs, actionneurs, Wi-Fi et Firebase.</p>
+        </article>
+
+        <article>
+            <b>04</b>
+            <h3>Simulation & Design</h3>
+            <p>MATLAB, Simulink, SolidWorks, CATIA, CAO/DAO et modélisation.</p>
+        </article>
+
+        <article>
+            <b>05</b>
+            <h3>Software Engineering</h3>
+            <p>C, C++, Python, ROS 2, Ubuntu, HTML, CSS et JavaScript.</p>
+        </article>
+
+        <article>
+            <b>06</b>
+            <h3>Prototypage</h3>
+            <p>Schémas de câblage, intégration électronique, essais et analyse des limites.</p>
+        </article>
+    </div>
+</section>
+
+<!-- PARCOURS -->
+<section id="journey" class="section">
+    <p class="eyebrow">04 / JOURNEY</p>
+    <h2>Construire une expertise,<br><em>projet après projet.</em></h2>
+
+    <div class="timeline">
+
+        <div>
+            <b>2019 — 2022</b>
+            <h3>Baccalauréat scientifique</h3>
+            <p>Lycée Seydina Limamou Laye, Guédiawaye.</p>
+        </div>
+
+        <div>
+            <b>2022 — 2025</b>
+            <h3>Licence Robotique</h3>
+            <p>Université Numérique Cheikh Hamidou Kane.</p>
+        </div>
+
+        <div>
+            <b>2025</b>
+            <h3>Hackathons UNCHK</h3>
+            <p>Smart Cities, IoT, développement durable et projets collaboratifs.</p>
+        </div>
+
+        <div>
+            <b>2026</b>
+            <h3>Formateur en initiation à la robotique</h3>
+            <p>Animation d’activités de découverte de la robotique auprès d’élèves et d’étudiants.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CENTRES D'INTÉRÊT -->
+<section class="section research">
+    <div>
+        <p class="eyebrow">05 / RESEARCH INTERESTS</p>
+        <h2>Perceive.<br>Reason.<br><em>Act autonomously.</em></h2>
+        <p class="muted">
+            Mon ambition est de développer des robots capables de percevoir leur environnement, d’analyser des données et d’agir de manière autonome dans des contextes réels.
+        </p>
+    </div>
+
+    <div class="tags">
+        <span>Autonomous Robotics</span>
+        <span>Computer Vision</span>
+        <span>AI for Agriculture</span>
+        <span>Embedded Systems</span>
+        <span>Smart Cities</span>
+        <span>Robotic Control</span>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+    <div>
+        <p class="eyebrow">06 / LET’S CONNECT</p>
+        <h2>Construisons quelque chose<br><em>d’intelligent.</em></h2>
+        <p class="muted">
+            Ouvert aux stages, projets, collaborations et programmes de Master en robotique et IA.
+        </p>
+    </div>
+
+    <div class="details">
+        <a href="mailto:syllafallou687@gmail.com">
+            <small>Email</small>
+            <b>syllafallou687@gmail.com ↗</b>
+        </a>
+
+        <a href="tel:+221761817216">
+            <small>Téléphone</small>
+            <b>+221 76 181 72 16 ↗</b>
+        </a>
+
+        <div>
+            <small>Localisation</small>
+            <b>Dakar, Sénégal</b>
+        </div>
+
+        <a href="https://www.linkedin.com/in/fallousylla/" target="_blank">
+            <small>LinkedIn</small>
+            <b>fallousylla ↗</b>
+        </a>
+
+        <button id="copy">Copier l’email</button>
+        <p id="status"></p>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    © 2026 Fallou Sylla
+    <span>Designed & engineered with curiosity.</span>
+    <a href="#home">Back to top ↑</a>
+</footer>
+
+</body>
+</html>
